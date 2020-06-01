@@ -29,11 +29,11 @@
 <!-- PROJECT LOGO -->
 <br />
 <p align="center">
-  <a href="https://github.com/othneildrew/Best-README-Template">
-    <img src="images/logo.png" alt="Logo" width="80" height="80">
+  <a href="https://github.com/PedroLima92/dfnMesh">
+    <img src="https://github.com/PedroLima92/dfnMesh/blob/master/documentation/img/octagon-vol.png" alt="Logo" width="25%" height="25%">
   </a>
 
-  <h3 align="center">Best-README-Template</h3>
+  <h2 align="center">Best-README-Template</h2>
 
   <p align="center">
     An awesome README template to jumpstart your projects!
