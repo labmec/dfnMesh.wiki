@@ -20,7 +20,7 @@ This input
 ```html
 <img 
     src="https://latex.codecogs.com/svg.latex?
-        \mathbf{E}=\frac{1}{2}%28\nabla\mathbf{u}&plus;\nabla\mathbf{u}^{\top}%29" 
+        \mathbf{E}=\frac{1}{2}%28\nabla\mathbf{u}&plus;\nabla\mathbf{u}^\text{T}%29" 
     title="Green-Lagrange strain tensor" 
 />
 ```
@@ -28,7 +28,7 @@ This input
 Will generate this equation
 
 <img 
-     src="https://latex.codecogs.com/svg.latex?\mathbf{E}=\frac{1}{2}%28\nabla\mathbf{u}&plus;\nabla\mathbf{u}^{\top}%29" 
+     src="https://latex.codecogs.com/svg.latex?\mathbf{E}=\frac{1}{2}%28\nabla\mathbf{u}&plus;\nabla\mathbf{u}^\text{T}%29" 
      title="Green-Lagrange strain tensor" 
 />
 
