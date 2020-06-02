@@ -14,4 +14,4 @@ DFNMesh::Tetrahedralize();
 ```
 
 ## Logic summary
-- [ ] Lines that should enter
+- [ ] Lines that should
