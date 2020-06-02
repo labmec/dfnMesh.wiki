@@ -11,7 +11,7 @@
 
 **Templates and Tutorials**
 
-- [ReadMe.md](https://github.com/PedroLima92/dfnMesh/wiki/%5Btemp.%5D-readme.md)
-- [Equation rendering](https://github.com/PedroLima92/dfnMesh/wiki/%5Btutor%5D-equations)
+- [ReadMe.md](https://github.com/PedroLima92/dfnMesh/wiki/template_readme.md)
+- [Equation rendering](https://github.com/PedroLima92/dfnMesh/wiki/tutorial_equations)
 
 **Drafts**
