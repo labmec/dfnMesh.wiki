@@ -14,4 +14,50 @@ DFNMesh::Tetrahedralize();
 ```
 
 ## Logic summary
-- [ ] Lines that should
+
+> Lines of the fracture surface and 1D sides of volumes
+- [x] **Lines that should enter:** 
+  - [x] If line has children, skip to next 
+  - [x] Edges with material id == fracture; 
+  - [x] Lines whose elder is an edge of an element with no father; 
+
+
+<br>
+
+> Faces of fracture surface and 2D sides of volumes
+- [x] **Faces that should enter:** 
+  - [x] // fracture surface elements 
+  - [x] Faces with no children  
+  - [x] + material id of fracture surface  
+  - [x] + elder has no neighbour volume through (n-1)side; 
+  - [x] // interface of macro elements 
+  - [x] If(has father) continue; 
+  - [x] material id intact → enters with old code → continue 
+  - [x] If(does not have 3D neighbour through side (n-1)) continue; 
+
+<br>
+
+
+- [x] **Lines-in-Surface**  
+
+> Lines of fracture surface whose elder does not have a mesh_dim neighbour without a father.
+
+  - [x] Line{a,b,c} In Surface {x} (if this is the only way, code needs an std::set<int> to remove duplicates) 
+  - [x] Loop over 2D elements; 
+  - [x] HasFather → continue 
+  - [x] !HasSubelements → continue 
+  - [x] If mesh_dim == 3 && has no neighbour through side (n-1) → continue 
+  - [x] Get youngestChildren 
+  - [x] Std::set candidate_ribs 
+  - [x] Loop through children and get all ribs of material fracture 
+  - [x] Print "Curve{" 
+  - [x] Loop through candidates 
+  - [x] Get candidate elder 
+  - [x] If elder has mesh_dim-D neighbour through side (n-1) with no father → continue 
+  - [x] Print candidate 
+  - [x] Print "In Surface{iel};\n" 
+
+<br>
+
+- [x] **Simplify surface loop**
+- [x] Simplify volume
