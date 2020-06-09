@@ -115,12 +115,17 @@ private:
 	/// Vector of subelements
 	TPZManVector<int64_t> fSubElements;
 	
+	/// Indices of elements enclosed by this volume
+	TPZManVector<int64_t> fEnclosedFaces;
+
+	/// Flag for cut volumes
+	bool fIsCut;
 ```
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbLTQ3NzgyOTA1NywxNDg1Njc3ODk0LDU5Nj
-kxMTAzOCwzMjQ2NDc1MzksLTY1NzYyNjUxNywtMTQ4NDc5NDI2
-OCwtMTE1OTMzOTQ2NCw1ODE0OTE5MjgsLTI4MzUzNjU5OSwtNj
-I3MTI1NzIyLDMzNjE2MjAzMSwtNzM5Nzk0NzIzLC05ODc3NjI3
-MjIsLTcxMTU5NzIxNSwtMTkyOTgxNDY1OSw4NDA1ODcxODVdfQ
-==
+eyJoaXN0b3J5IjpbOTE0MTA1NDEyLC00Nzc4MjkwNTcsMTQ4NT
+Y3Nzg5NCw1OTY5MTEwMzgsMzI0NjQ3NTM5LC02NTc2MjY1MTcs
+LTE0ODQ3OTQyNjgsLTExNTkzMzk0NjQsNTgxNDkxOTI4LC0yOD
+M1MzY1OTksLTYyNzEyNTcyMiwzMzYxNjIwMzEsLTczOTc5NDcy
+MywtOTg3NzYyNzIyLC03MTE1OTcyMTUsLTE5Mjk4MTQ2NTksOD
+QwNTg3MTg1XX0=
 -->
