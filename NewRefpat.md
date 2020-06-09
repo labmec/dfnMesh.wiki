@@ -2,6 +2,7 @@
 
 ## Objectives
 
+--test change--
 New datastructure should now enable the conceptualization of a refinement pattern to be created and manipulated before the creation of subelements takes place.
 Our goal is to use this datastructure to manipulate and optimize intersections between fractures and mesh to handle degenerate cases.
 
@@ -122,10 +123,10 @@ private:
 	bool fIsCut;
 ```
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbOTE0MTA1NDEyLC00Nzc4MjkwNTcsMTQ4NT
-Y3Nzg5NCw1OTY5MTEwMzgsMzI0NjQ3NTM5LC02NTc2MjY1MTcs
-LTE0ODQ3OTQyNjgsLTExNTkzMzk0NjQsNTgxNDkxOTI4LC0yOD
-M1MzY1OTksLTYyNzEyNTcyMiwzMzYxNjIwMzEsLTczOTc5NDcy
-MywtOTg3NzYyNzIyLC03MTE1OTcyMTUsLTE5Mjk4MTQ2NTksOD
-QwNTg3MTg1XX0=
+eyJoaXN0b3J5IjpbLTg0OTY5MzMwOCw5MTQxMDU0MTIsLTQ3Nz
+gyOTA1NywxNDg1Njc3ODk0LDU5NjkxMTAzOCwzMjQ2NDc1Mzks
+LTY1NzYyNjUxNywtMTQ4NDc5NDI2OCwtMTE1OTMzOTQ2NCw1OD
+E0OTE5MjgsLTI4MzUzNjU5OSwtNjI3MTI1NzIyLDMzNjE2MjAz
+MSwtNzM5Nzk0NzIzLC05ODc3NjI3MjIsLTcxMTU5NzIxNSwtMT
+kyOTgxNDY1OSw4NDA1ODcxODVdfQ==
 -->
