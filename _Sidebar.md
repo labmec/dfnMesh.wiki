@@ -7,7 +7,7 @@
 
 - [Schemes](https://docs.google.com/presentation/u/2/) (private)
 - [New Shell](https://github.com/PedroLima92/dfnMesh/wiki/newshell)
-- [New refpats](https://github.com/PedroLima92/dfnMesh/wiki/newrefpats)
+- [New refpats](https://github.com/PedroLima92/dfnMesh/wiki/NewRefpat)
 
 **Templates and Tutorials**
 
