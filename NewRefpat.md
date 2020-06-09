@@ -19,7 +19,7 @@ namespace DFNFractureMesh
 namespace DFNRibs
 	SetChildren();
 	DivideRib();
-	DFNRibs(int index, bool inplane); //default constructor
+	DFNRibs(int64_t index, bool inplane); //default constructor
 
 namespace DFNFace
 	SetChildren();
@@ -77,10 +77,16 @@ private:
 class  DFNFracture
 {
 private:
-	/// Map of intersected ribs
+	///	Default tolerance
+	REAL fTolerance = 1.e-3;
+	
+	/// Pointer for the geometric mesh
+	TPZGeoMesh *fGMesh;
+	
+	/// Map of ribs affected by this fracture
 	std::map<int64_t, DFNRibs> fRibs;
 
-	/// Map of intersected faces
+	/// Map of faces affected by this fracture
 	std::map<int64_t, DFNFace> fFaces;
 
 	/// A planar convex polygon that indicates an insertion location for a fracture
@@ -89,21 +95,30 @@ private:
 	/// Map of elements on fracture surface
 	std::map<int64_t, TPZGeoEl *> fSurface;
 
-	/// Pointer for the geometric mesh
-	TPZGeoMesh *fGMesh;
-
-	///
+	/// A set of constraints to the surface mesh of the fracture
+	std::map<int64_t, TPZGeoEl *> fOutline;
 
 	/// Material id of elements at fracture surface
 	int fSurfaceMaterial = 40;
 
-	/// Material id of mesh elements cut by fracture
-	int fTransitionMaterial = 18;
 // [...]
 }
 ```
+
+```cpp
+	class  DFNVolume
+{
+private:
+	/// pointer to its original geometric element
+	TPZGeoEl *fGeoEl;
+	
+	/// Vector of subelements
+	
+```
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbLTI4MzUzNjU5OSwtNjI3MTI1NzIyLDMzNj
-E2MjAzMSwtNzM5Nzk0NzIzLC05ODc3NjI3MjIsLTcxMTU5NzIx
-NSwtMTkyOTgxNDY1OSw4NDA1ODcxODVdfQ==
+eyJoaXN0b3J5IjpbMTQ4NTY3Nzg5NCw1OTY5MTEwMzgsMzI0Nj
+Q3NTM5LC02NTc2MjY1MTcsLTE0ODQ3OTQyNjgsLTExNTkzMzk0
+NjQsNTgxNDkxOTI4LC0yODM1MzY1OTksLTYyNzEyNTcyMiwzMz
+YxNjIwMzEsLTczOTc5NDcyMywtOTg3NzYyNzIyLC03MTE1OTcy
+MTUsLTE5Mjk4MTQ2NTksODQwNTg3MTg1XX0=
 -->
