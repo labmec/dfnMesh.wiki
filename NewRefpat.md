@@ -2,6 +2,9 @@
 
 ## Objectives
 
+- Rewrite datastructure
+- Separate split pattern definition/optimization from refinement
+
 New datastructure should now enable the conceptualization of a refinement pattern to be created and manipulated before the creation of subelements takes place.
 Our goal is to use this datastructure to manipulate and optimize intersections between fractures and mesh to handle degenerate cases.
 
@@ -121,11 +124,37 @@ private:
 	/// Flag for cut volumes
 	bool fIsCut;
 ```
+
+```cpp
+struct DFNMesh
+{
+private:
+	/// list of fractures
+	std::list<DFNFracture *> fFractures;
+
+	/// volumes
+	std::map<int64_t, DFNVolume> fVolumes;
+
+	/// smallest acceptable length for this mesh
+	REAL fTolLenght = 1e-5;
+
+	/// smallest acceptable aspect ratio for this mesh
+	REAL fTolRatio = 0.2;
+
+	/// geometric mesh
+	TPZGeoMesh *fGmesh;
+
+// [...]
+}
+```
+
+
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbLTE3NTY5NjY2LDkxNDEwNTQxMiwtNDc3OD
-I5MDU3LDE0ODU2Nzc4OTQsNTk2OTExMDM4LDMyNDY0NzUzOSwt
-NjU3NjI2NTE3LC0xNDg0Nzk0MjY4LC0xMTU5MzM5NDY0LDU4MT
-Q5MTkyOCwtMjgzNTM2NTk5LC02MjcxMjU3MjIsMzM2MTYyMDMx
-LC03Mzk3OTQ3MjMsLTk4Nzc2MjcyMiwtNzExNTk3MjE1LC0xOT
-I5ODE0NjU5LDg0MDU4NzE4NV19
+eyJoaXN0b3J5IjpbLTExNjEyODcwMjEsLTI5OTcwMjczMyw3Nj
+UzNTM1MzUsLTQzNDQ3Njc0NSwtMTc1Njk2NjYsOTE0MTA1NDEy
+LC00Nzc4MjkwNTcsMTQ4NTY3Nzg5NCw1OTY5MTEwMzgsMzI0Nj
+Q3NTM5LC02NTc2MjY1MTcsLTE0ODQ3OTQyNjgsLTExNTkzMzk0
+NjQsNTgxNDkxOTI4LC0yODM1MzY1OTksLTYyNzEyNTcyMiwzMz
+YxNjIwMzEsLTczOTc5NDcyMywtOTg3NzYyNzIyLC03MTE1OTcy
+MTVdfQ==
 -->
