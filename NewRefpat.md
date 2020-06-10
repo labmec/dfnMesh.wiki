@@ -19,7 +19,7 @@ namespace DFNFractureMesh
 	SplitFaces();
 	SplitRibs();
 
-namespace DFNRibs
+namespace DFNRib
 	SetChildren();
 	DivideRib();
 	DFNRibs(int64_t index, bool inplane); //default constructor
@@ -61,14 +61,14 @@ private:
 	/// status vector describes the topology of the intersection
 	TPZManVector<int, 9> fStatus;
 
-	/// Anticipated coordinates of in-plane intersection (may not be real coordinates)
+	/// Anticipated coordinates of in-plane intersection node (may not be real coordinates)
 	TPZManVector<REAL, 3> fCoord;
 	
-	/// Index of in-plane intersection
+	/// Index of in-plane intersection node
 	int64_t fIntersectionIndex = -1;
 	
 	/// Pointer to a fracture mesh
-	DFNFractureMesh *fFracMesh = nullptr;
+	DFNFracture *fFracture = nullptr;
 
 	/// Vector with indices of its ribs
 	TPZManVector<int64_t, 4> fRibs;
@@ -150,11 +150,11 @@ private:
 
 
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbLTExNjEyODcwMjEsLTI5OTcwMjczMyw3Nj
-UzNTM1MzUsLTQzNDQ3Njc0NSwtMTc1Njk2NjYsOTE0MTA1NDEy
-LC00Nzc4MjkwNTcsMTQ4NTY3Nzg5NCw1OTY5MTEwMzgsMzI0Nj
-Q3NTM5LC02NTc2MjY1MTcsLTE0ODQ3OTQyNjgsLTExNTkzMzk0
-NjQsNTgxNDkxOTI4LC0yODM1MzY1OTksLTYyNzEyNTcyMiwzMz
-YxNjIwMzEsLTczOTc5NDcyMywtOTg3NzYyNzIyLC03MTE1OTcy
-MTVdfQ==
+eyJoaXN0b3J5IjpbLTEwMDY2Mzk4MTYsNDcwMjIzMzA4LDcyNz
+c5OTY0OCwtMTE2MTI4NzAyMSwtMjk5NzAyNzMzLDc2NTM1MzUz
+NSwtNDM0NDc2NzQ1LC0xNzU2OTY2Niw5MTQxMDU0MTIsLTQ3Nz
+gyOTA1NywxNDg1Njc3ODk0LDU5NjkxMTAzOCwzMjQ2NDc1Mzks
+LTY1NzYyNjUxNywtMTQ4NDc5NDI2OCwtMTE1OTMzOTQ2NCw1OD
+E0OTE5MjgsLTI4MzUzNjU5OSwtNjI3MTI1NzIyLDMzNjE2MjAz
+MV19
 -->
